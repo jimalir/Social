@@ -3,178 +3,202 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Malir Matters – Youth Competition</title>
+<title>Malir Matters – Youth Research &amp; Media Competition</title>
+<meta name="description" content="District Malir ke naujawano ke liye research aur media muqabla. Masail dhoondein, hal pesh karein, inaam jeetein.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f6f3;--card:#fff;--tx:#14231b;--mu:#5d6d64;--pr:#0b6b44;--pr2:#e2f2ea;--ac:#f0b429;--bd:#e0e6e1;--er:#b3261e;--sh:0 6px 24px rgba(11,60,38,.08)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1511;--card:#17211b;--tx:#e9f1eb;--mu:#9baba2;--pr:#34b57a;--pr2:#1b3226;--bd:#273429;--er:#f2b8b5;--sh:none}}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.65 Poppins,system-ui,sans-serif;padding-bottom:env(safe-area-inset-bottom,0px)}
-.top{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--bd);padding:env(safe-area-inset-top,0px) 16px 0}
-.top div{max-width:1000px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;flex-wrap:wrap}
-.logo{font-weight:800;font-size:1.15rem;color:var(--pr)}.logo i{font-style:normal;color:var(--ac)}
-nav{display:flex;gap:4px;flex-wrap:wrap}nav button{border:0;background:none;color:var(--mu);padding:7px 14px;border-radius:99px;font:500 .88rem Poppins,sans-serif;cursor:pointer}
-nav button.on{background:var(--pr);color:#fff}
-.hero{background:linear-gradient(135deg,#06402a,#0b6b44 60%,#1b8a5a);color:#fff;text-align:center;padding:64px 20px 72px}
-.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;margin:0 0 12px;font-weight:800}.hero h1 span{color:var(--ac)}
-.hero p{max-width:600px;margin:0 auto 24px;opacity:.92}
-.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:22px}.chips b{background:rgba(255,255,255,.14);padding:6px 14px;border-radius:99px;font-weight:500;font-size:.85rem}
-main{max-width:1000px;margin:auto;padding:24px 16px 48px}
-.btn{display:inline-block;background:var(--ac);color:#2a1f00;border:0;padding:12px 26px;border-radius:99px;font:700 .95rem Poppins,sans-serif;cursor:pointer}
-.btn.g{background:var(--pr);color:#fff}.btn.sm{padding:6px 14px;font-size:.8rem}.btn.o{background:var(--pr2);color:var(--pr)}
-h2.t{font-size:1.5rem;margin:36px 0 4px;font-weight:700}p.s{color:var(--mu);margin:0 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:20px;box-shadow:var(--sh)}
-.card h3{margin:6px 0;font-size:1.05rem}.ic{font-size:1.8rem}
-.step{display:flex;gap:12px}.step b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--pr);color:#fff;display:grid;place-items:center}
-.pod{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:end;text-align:center}
-.pod div{background:var(--card);border:1px solid var(--bd);border-radius:18px 18px 0 0;padding:16px 8px;box-shadow:var(--sh)}
-.pod .p1{padding-top:36px;background:linear-gradient(var(--pr2),var(--card))}.pod .p3{padding-top:12px}.pod span{font-size:2rem;display:block}
-.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:.88rem}.bar i{flex:1;height:10px;background:var(--pr2);border-radius:9px;overflow:hidden}.bar u{display:block;height:100%;background:var(--pr)}.bar em{width:150px;font-style:normal}.bar b{width:38px;text-align:right}
-.tag{display:inline-block;background:var(--pr2);color:var(--pr);padding:2px 12px;border-radius:99px;font-size:.75rem;font-weight:600;margin-right:4px}
-.mu{color:var(--mu);font-size:.88rem}
-label{display:block;margin:14px 0 5px;font-size:.82rem;font-weight:600;color:var(--mu)}
-input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--bd);border-radius:12px;background:var(--bg);color:var(--tx);font:inherit}
-input:focus,select:focus,textarea:focus{outline:0;border-color:var(--pr)}textarea{min-height:100px;resize:vertical}input[type=checkbox],input[type=range]{width:auto;padding:0}input[type=range]{width:100%}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.row{grid-template-columns:1fr}.pod{gap:6px}.bar em{width:110px}}
-.msg{padding:12px 14px;border-radius:12px;margin-top:14px;background:var(--pr2);color:var(--pr);font-weight:500}.msg.er{color:var(--er)}
-.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{padding:9px;border-bottom:1px solid var(--bd);text-align:left;white-space:nowrap;font-size:.88rem}
-.sk{height:140px;border-radius:18px;background:var(--pr2);margin-bottom:14px;opacity:.6}
-footer{text-align:center;color:var(--mu);font-size:.8rem;padding:24px}
+:root{--g:#34c985;--g2:#0f9d63;--gold:#f5c04a;--bg:#06110b;--tx:#eaf4ee;--mu:#9bb3a6;--gl:rgba(255,255,255,.06);--bd:rgba(255,255,255,.13)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 Poppins,system-ui,sans-serif;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden}.bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;animation:fl 18s ease-in-out infinite alternate}
+.bg .b1{width:520px;height:520px;background:#0f9d63;top:-120px;left:-120px}.bg .b2{width:460px;height:460px;background:#b8861b;top:30%;right:-140px;animation-delay:-6s;opacity:.28}.bg .b3{width:560px;height:560px;background:#0a5f3d;bottom:-200px;left:25%;animation-delay:-11s}
+@keyframes fl{to{transform:translate(70px,50px) scale(1.15)}}
+.glow{position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(52,201,133,.16),transparent 65%);transform:translate(-50%,-50%);z-index:-1;left:50%;top:30%}
+.glass{background:var(--gl);border:1px solid var(--bd);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);border-radius:24px;box-shadow:0 12px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.1)}
+.wrap{max-width:1080px;margin:auto;padding:0 18px}
+/* nav */
+.nav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(1080px,calc(100% - 24px));z-index:20;display:flex;align-items:center;justify-content:space-between;padding:8px 10px 8px 20px;border-radius:99px}
+.logo{font-weight:800;font-size:1.1rem;text-decoration:none}.logo i{font-style:normal;color:var(--gold)}
+.nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}.nav ul a{text-decoration:none;color:var(--mu);font-size:.85rem;padding:7px 13px;border-radius:99px;transition:.2s}.nav ul a:hover{color:#fff;background:rgba(255,255,255,.08)}
+@media(max-width:760px){.nav ul{display:none}}
+.btn{display:inline-block;border:0;cursor:pointer;text-decoration:none;font:700 .92rem Poppins,sans-serif;padding:12px 26px;border-radius:99px;background:linear-gradient(135deg,var(--g),var(--g2));color:#04150d;box-shadow:0 8px 28px rgba(52,201,133,.35);transition:.25s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(52,201,133,.5)}.btn.sm{padding:9px 20px;font-size:.82rem}
+.btn.gh{background:var(--gl);color:var(--tx);border:1px solid var(--bd);box-shadow:none}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45),transparent 70%);transform:translateX(-120%)}.btn:hover::after{transform:translateX(120%);transition:.7s}
+/* hero */
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:120px 0 60px}
+.badge{display:inline-flex;gap:8px;align-items:center;padding:7px 16px;border-radius:99px;font-size:.8rem;color:var(--g)}
+.badge b{width:8px;height:8px;border-radius:50%;background:var(--g);animation:pl 1.6s infinite}@keyframes pl{0%{box-shadow:0 0 0 0 rgba(52,201,133,.7)}100%{box-shadow:0 0 0 12px transparent}}
+h1{font-size:clamp(2.5rem,8vw,5.4rem);line-height:1.08;margin:22px 0 18px;font-weight:800;letter-spacing:-.02em}
+.gt{background:linear-gradient(100deg,var(--g),var(--gold),var(--g));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}@keyframes sh{to{background-position:200% center}}
+.hero p.lead{max-width:640px;margin:0 auto 30px;color:var(--mu);font-size:1.08rem}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cd{display:flex;gap:10px;justify-content:center;margin:44px 0 0}.cd div{width:78px;padding:12px 0;text-align:center}.cd b{display:block;font-size:1.7rem;font-weight:700;line-height:1.2}.cd span{font-size:.7rem;color:var(--mu);text-transform:uppercase;letter-spacing:.1em}
+.cdl{font-size:.8rem;color:var(--mu);margin-top:34px}
+/* sections */
+section{padding:84px 0}.eyebrow{color:var(--g);font-weight:600;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.2;margin:8px 0 12px;font-weight:700}.sub{color:var(--mu);max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:34px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:-30px}.stat{padding:20px;text-align:center}.stat b{font-size:2.2rem;font-weight:800;color:var(--gold);display:block;line-height:1.2}.stat span{color:var(--mu);font-size:.85rem}
+.cat{padding:28px;transition:transform .15s,border-color .3s;transform-style:preserve-3d}.cat:hover{border-color:rgba(52,201,133,.5)}
+.ic{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:1.7rem;background:linear-gradient(135deg,rgba(52,201,133,.3),rgba(245,192,74,.2));margin-bottom:14px}
+.cat h3{margin:0 0 6px;font-size:1.15rem}.cat p{margin:0;color:var(--mu);font-size:.92rem}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}@media(max-width:800px){.about{grid-template-columns:1fr}}
+.pts{display:grid;gap:12px}.pts div{padding:16px 18px;display:flex;gap:14px;align-items:flex-start}.pts em{font-style:normal;font-size:1.4rem}.pts b{display:block}.pts span{color:var(--mu);font-size:.88rem}
+.tl{position:relative;margin-top:34px;padding-left:34px}.tl::before{content:"";position:absolute;left:13px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--g),transparent)}
+.st{position:relative;padding:18px 22px;margin-bottom:14px}.st::before{content:attr(data-n);position:absolute;left:-34px;top:16px;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--g),var(--g2));color:#04150d;font-weight:700;font-size:.85rem;display:grid;place-items:center;box-shadow:0 0 0 6px rgba(52,201,133,.15)}
+.st b{display:block}.st span{color:var(--mu);font-size:.92rem}
+.pod{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end;margin-top:40px;text-align:center}
+.pod .glass{padding:22px 10px;border-radius:24px 24px 6px 6px}.pod .p1{padding-top:52px;border-color:rgba(245,192,74,.5);background:linear-gradient(rgba(245,192,74,.14),var(--gl))}.pod .p3{padding-top:12px}
+.pod span{font-size:2.6rem;display:block;animation:bob 3.5s ease-in-out infinite}.pod .p1 span{font-size:3.4rem}@keyframes bob{50%{transform:translateY(-8px)}}.pod small{color:var(--mu);display:block}
+.top10{margin:18px auto 0;padding:14px 20px;text-align:center;color:var(--mu);font-size:.92rem}
+.bar{display:flex;align-items:center;gap:14px;margin:14px 0}.bar em{width:170px;font-style:normal;font-size:.9rem}.bar i{flex:1;height:10px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}.bar u{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--g),var(--gold));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}.bar b{width:42px;text-align:right;color:var(--gold)}
+@media(max-width:560px){.bar em{width:110px;font-size:.8rem}.cd div{width:66px}}
+details{padding:0;margin-bottom:12px}summary{cursor:pointer;padding:18px 22px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--g);font-size:1.4rem;line-height:1;transition:.3s}details[open] summary::after{transform:rotate(45deg)}details p{margin:0;padding:0 22px 18px;color:var(--mu)}
+/* form */
+.reg{padding:34px;max-width:720px;margin:34px auto 0}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.row{grid-template-columns:1fr}.reg{padding:22px}}
+label{display:block;margin:14px 0 6px;font-size:.8rem;font-weight:600;color:var(--mu)}
+input,select{width:100%;padding:13px 16px;border-radius:14px;border:1.5px solid var(--bd);background:rgba(255,255,255,.05);color:var(--tx);font:inherit;transition:.2s}
+input:focus,select:focus{outline:0;border-color:var(--g);box-shadow:0 0 0 4px rgba(52,201,133,.15)}select option{background:#0d1f16}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.85rem}.chk input{width:auto;margin-top:6px}
+.er{color:#ffb4ab;margin-top:12px;font-size:.9rem}
+footer{text-align:center;color:var(--mu);font-size:.82rem;padding:34px 18px 50px;border-top:1px solid var(--bd)}
+/* modal */
+.ov{position:fixed;inset:0;z-index:50;background:rgba(2,8,5,.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:none;place-items:center;padding:18px}.ov.on{display:grid}
+.md{max-width:440px;width:100%;padding:34px 28px;text-align:center;animation:pop .45s cubic-bezier(.2,1.3,.4,1)}@keyframes pop{from{opacity:0;transform:scale(.85) translateY(20px)}}
+.ok{width:78px;height:78px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--g),var(--g2));box-shadow:0 0 0 10px rgba(52,201,133,.15)}
+.ok svg{width:38px;stroke:#04150d;stroke-width:3.5;fill:none;stroke-dasharray:40;stroke-dashoffset:40;animation:dr .6s .3s forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.md h3{margin:6px 0;font-size:1.5rem}.md p{color:var(--mu);margin:0 0 18px;font-size:.92rem}
+.lnk{display:flex;gap:8px;align-items:center;padding:8px 8px 8px 14px;border-radius:14px;margin-bottom:14px;font-size:.78rem;color:var(--mu);word-break:break-all;text-align:left}
+.cf{position:fixed;top:-10px;width:9px;height:14px;z-index:60;animation:fall linear forwards}@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+/* reveal */
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="top"><div><span class="logo">Malir <i>Matters</i></span><nav id="nav"></nav></div></div>
-<div id="app"></div>
+<div class="bg"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div><div class="glow" id="glow"></div>
+
+<header class="nav glass"><a class="logo" href="#top">Malir <i>Matters</i></a>
+<ul><li><a href="#about">About</a></li><li><a href="#cats">Categories</a></li><li><a href="#how">Process</a></li><li><a href="#prizes">Inamaat</a></li><li><a href="#faq">FAQ</a></li></ul>
+<a class="btn sm" href="#register">Register</a></header>
+
+<div class="wrap" id="top">
+<div class="hero"><div>
+ <span class="badge glass"><b></b> District Malir · Registration open</span>
+ <h1>Malir ke masail.<br><span class="gt">Naujawano ki awaaz.</span></h1>
+ <p class="lead">Research karein, hal pesh karein, video ya documentary banayein. Apne District ki kahani khud likhein aur inaam jeetein.</p>
+ <div class="cta"><a class="btn" href="#register">Contest mein shamil hon →</a><a class="btn gh" href="#about">Aur jaanein</a></div>
+ <div class="cd" id="cd"></div><div class="cdl">Registration aur submission band hone mein baqi waqt</div>
+</div></div>
+
+<div class="wrap"><div class="stats">
+ <div class="glass stat rv"><b data-to="18" data-s="+">0</b><span>Umar (saal)</span></div>
+ <div class="glass stat rv"><b data-to="3">0</b><span>Categories</span></div>
+ <div class="glass stat rv"><b data-to="3">0</b><span>Top winners</span></div>
+ <div class="glass stat rv"><b data-to="10">0</b><span>Top finalists</span></div></div></div>
+
+<section id="about"><div class="wrap about">
+ <div class="rv"><span class="eyebrow">Malir Matters kya hai</span><h2>Ek platform jahan masla sirf shikayat nahi, <span class="gt">hal</span> ban jata hai</h2>
+ <p class="sub">Malir Matters District Malir ka public digital media platform hai. Hum naujawano ko mauqa dete hain ke woh apne ilaqe ke asal masail par research karein, saboot ke saath unhein dikhayein aur practical hal pesh karein. Behtareen kaam hamare page par sab tak pahunchta hai.</p></div>
+ <div class="pts rv"><div class="glass"><em>🔍</em><p style="margin:0"><b>Facts par mabni</b><span>Har entry mein masla, saboot aur hal lazmi hai.</span></p></div>
+ <div class="glass"><em>⚖️</em><p style="margin:0"><b>Neutral judging</b><span>Alag alag shobon ke judges, wazeh scoring rubric.</span></p></div>
+ <div class="glass"><em>🤝</em><p style="margin:0"><b>Public ki shirkat</b><span>Muqabla naujawano ka, platform sab ka.</span></p></div></div>
+</div></section>
+
+<section id="cats"><div class="wrap"><div class="rv"><span class="eyebrow">Categories</span><h2>Apna andaz chunein</h2><p class="sub">Teen tareeqon mein se koi ek chunein, ya hunar ho to teeno mein hissa lein.</p></div>
+ <div class="grid">
+ <div class="glass cat rv"><div class="ic">📝</div><h3>Research Report</h3><p>Malir ke kisi masle par documented research: wajah, asraat aur hal.</p></div>
+ <div class="glass cat rv"><div class="ic">🎬</div><h3>Video (AI / Manual)</h3><p>Masle par taqatwar video. AI se banayein ya khud shoot karein, dono ki ijazat hai.</p></div>
+ <div class="glass cat rv"><div class="ic">📍</div><h3>On-Ground Documentary</h3><p>Maqam par ja kar logon se milein aur haqeeqat camera mein dikhayein.</p></div></div></div></section>
+
+<section id="how"><div class="wrap"><div class="rv"><span class="eyebrow">Process</span><h2>Shuru se inam tak</h2></div>
+ <div class="tl">
+ <div class="glass st rv" data-n="1"><b>Registration</b><span>Neeche chhota sa form bharein aur contest mein apni jagah pakki karein.</span></div>
+ <div class="glass st rv" data-n="2"><b>Masla chunein aur research karein</b><span>District Malir se mutaliq koi bhi local masla: pani, safai, sarak, taleem, sehat ya kuch aur.</span></div>
+ <div class="glass st rv" data-n="3"><b>Entry tayar karein</b><span>Report, video ya documentary bana kar Drive ya YouTube par upload karein.</span></div>
+ <div class="glass st rv" data-n="4"><b>Entry submit karein</b><span>Registration ke baad aap ko submission ka link milega. Wahan apni entry jama karwayein.</span></div>
+ <div class="glass st rv" data-n="5"><b>Judging aur nateeja</b><span>Judges score dete hain, Top 3 aur Top 10 ka elaan hota hai, aur behtareen kaam page par chalta hai.</span></div></div></div></section>
+
+<section id="prizes"><div class="wrap"><div class="rv" style="text-align:center"><span class="eyebrow">Inamaat</span><h2>Mehnat ka sila</h2></div>
+ <div class="pod rv"><div class="glass p2"><span>🥈</span><b>2nd Position</b><small>Inam yahan likhein</small></div><div class="glass p1"><span>🥇</span><b>1st Position</b><small>Inam yahan likhein</small></div><div class="glass p3"><span>🥉</span><b>3rd Position</b><small>Inam yahan likhein</small></div></div>
+ <div class="glass top10 rv">🏅 Top 10 finalists ko khusoosi pehchan, aur achi entries Malir Matters page par naam ke saath shaye hongi.</div></div></section>
+
+<section id="judging"><div class="wrap" style="max-width:780px"><div class="rv"><span class="eyebrow">Judging</span><h2>Number kaise milte hain</h2><p class="sub">Har judge in maiyaar par alag score deta hai, aur average se nateeja nikalta hai.</p></div>
+ <div class="glass rv" style="padding:26px;margin-top:26px" id="bars"></div></div></section>
+
+<section id="faq"><div class="wrap" style="max-width:780px"><div class="rv"><span class="eyebrow">FAQ</span><h2>Aam sawalat</h2></div><div style="margin-top:26px" class="rv">
+ <details class="glass"><summary>Kaun hissa le sakta hai?</summary><p>Koi bhi 18+ naujawan jo District Malir se talluq rakhta ho: students, graduates ya professionals.</p></details>
+ <details class="glass"><summary>Kya AI se video bana sakte hain?</summary><p>Ji haan. AI aur manual dono tareeqe jaiz hain, bas research aur saboot asal hone chahiye.</p></details>
+ <details class="glass"><summary>Entry kab aur kahan jama karwani hai?</summary><p>Registration mukammal hote hi aap ko submission ka link mil jayega. Aakhri tareekh se pehle entry jama karwayein.</p></details>
+ <details class="glass"><summary>Kya meri personal details public hongi?</summary><p>Nahi. WhatsApp number aur university sirf rabte ke liye hain. Shaye hone par sirf aap ka naam aur area dikhaya jata hai.</p></details>
+ <details class="glass"><summary>On-ground documentary mein kya ehtiyat karein?</summary><p>Apni safety ko pehle rakhein, kisi bare ya dost ke saath jayein, aur sarkari ya security jagahon par ijazat ke baghair filming na karein.</p></details>
+ <details class="glass"><summary>Kis qism ki entries qabool nahi hongi?</summary><p>Bina saboot ilzaam, zaati hamle, copy shuda content ya naffrat phailane wala material.</p></details></div></div></section>
+
+<section id="register"><div class="wrap"><div class="rv" style="text-align:center"><span class="eyebrow">Registration</span><h2>Apni jagah pakki karein</h2><p class="sub" style="margin:auto">Sirf 1 minute. Form bharne ke baad aap ko entry submit karne ka link mil jayega.</p></div>
+ <form class="glass reg rv" id="f" autocomplete="off">
+ <div class="row"><div><label>Poora naam</label><input name="name" required maxlength="80"></div><div><label>Umar</label><input name="age" type="number" min="18" max="45" required></div></div>
+ <div class="row"><div><label>WhatsApp number</label><input name="phone" type="tel" required maxlength="20" placeholder="03XX XXXXXXX"></div><div><label>Area / Town (Malir)</label><input name="area" required maxlength="80"></div></div>
+ <div class="row"><div><label>University / Profession</label><input name="org" required maxlength="100"></div><div><label>Kis category mein dilchaspi hai?</label><select name="cat"><option>Research Report</option><option>Video (AI / Manual)</option><option>On-Ground Documentary</option><option>Abhi tay nahi kiya</option></select></div></div>
+ <label class="chk"><input type="checkbox" name="consent" required> Meri umar 18+ hai aur main muqabley ke rules se ittefaq karta/karti hun.</label>
+ <button class="btn" id="sb" type="submit" style="width:100%;margin-top:20px">Register karein</button><div class="er" id="er"></div></form></div></section>
+</div>
 <footer>© Malir Matters · District Malir ka naujawan media platform</footer>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="glass md">
+ <div class="ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+ <h3 id="mt">Registration Done!</h3><p>Shukriya! Ab apni entry jama karwane ke liye neeche wala link kholein.</p>
+ <div class="glass lnk"><span id="lt" style="flex:1"></span><button class="btn sm gh" id="cp" type="button">Copy</button></div>
+ <a class="btn" id="go" style="width:100%">Entry Submit Karein →</a>
+ <button class="btn gh" id="dn" type="button" style="width:100%;margin-top:10px;box-shadow:none">Done</button></div></div>
 
 <script>
 /* ====== SETTINGS ====== */
-const API = "https://script.google.com/macros/s/AKfycbwV3qQoL_QgmgZdYrWf1uov99cMmnCtpx62MF-0xVriSGJpwupRnXpgEKoT639H_lyp/exec";
+const API = "https://script.google.com/macros/s/AKfycbx4e_SaPP1nS2QJ7WqFgZIti9-rXKQlultMk-f-xEKYaYZmnAnbdauo8J9HRaPIh_Em/exec";
 const DEADLINE = "2027-01-31";
-const PRIZES = [["🥇","1st Position","Inam yahan likhein"],["🥈","2nd Position","Inam yahan likhein"],["🥉","3rd Position","Inam yahan likhein"]];
+const SUBMIT_PAGE = "submit.html";
 const RUBRIC = [["Research quality",30],["Hal ki practicality",25],["Creativity",20],["Presentation",15],["Originality",10]];
 /* ======================= */
-const CATS = {research:"Research Report", video:"Video (AI / Manual)", doc:"On-Ground Documentary"};
 const $ = s => document.querySelector(s);
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const safeUrl = u => /^https?:\/\//i.test(u) ? u : "#";
-const ready = !API.startsWith("PASTE");
-const post = async o => (await fetch(API, {method:"POST", body:JSON.stringify(o)})).json();
-let cred = null;
-const tabs = [["home","Home"],["join","Hissa Lein"],["gallery","Entries"],["judge","Judges"]];
+$("#bars").innerHTML = RUBRIC.map(([n,w]) => `<div class="bar"><em>${n}</em><i><u data-w="${w*3}"></u></i><b>${w}%</b></div>`).join("");
 
-addEventListener("hashchange", render); $("#nav").onclick = e => { if (e.target.dataset.k) location.hash = e.target.dataset.k; };
-function render(){
-  const p = location.hash.slice(1) || "home";
-  $("#nav").innerHTML = tabs.map(([k,l]) => `<button data-k="${k}" class="${p===k?"on":""}">${l}</button>`).join("");
-  ({home, join, gallery, judge}[p] || home)(); scrollTo(0,0);
-}
-const needApi = () => `<main><div class="msg er">Backend set nahi hua. index.html mein API link paste karein.</div></main>`;
+// countdown
+const end = new Date(DEADLINE + "T23:59:59+05:00");
+function tick(){ let s = Math.max(0, Math.floor((end - Date.now())/1000)); const v = [["Din",86400],["Ghante",3600],["Minute",60],["Second",1]];
+  $("#cd").innerHTML = v.map(([l,d]) => { const n = Math.floor(s/d); s %= d; return `<div class="glass"><b>${String(n).padStart(2,"0")}</b><span>${l}</span></div>`; }).join(""); }
+tick(); setInterval(tick, 1000);
 
-function home(){
-  $("#app").innerHTML = `
-  <section class="hero"><h1>Apne Malir ke masail,<br><span>apni awaaz</span></h1>
-  <p>District Malir ke naujawan: research karein, hal pesh karein, video ya documentary banayein, aur inaam jeetein.</p>
-  <a class="btn" href="#join">Abhi hissa lein →</a>
-  <div class="chips"><b>18+ naujawan</b><b>Top 3 ko inamaat</b><b>Top 10 ki pehchan</b><b>Aakhri tareekh: ${esc(DEADLINE)}</b></div></section>
-  <main>
-  <h2 class="t">Kya karna hai?</h2><p class="s">Teen tareeqon mein se koi ek chunein</p>
-  <div class="grid">
-   <div class="card"><div class="ic">📝</div><h3>Research Report</h3><p class="mu">Malir ke kisi masle par documented research aur uska hal.</p></div>
-   <div class="card"><div class="ic">🎬</div><h3>Video (AI / Manual)</h3><p class="mu">Masle par video banayein. AI aur manual dono ki ijazat hai.</p></div>
-   <div class="card"><div class="ic">📍</div><h3>On-Ground Documentary</h3><p class="mu">Maqam par ja kar haqeeqat ki documentary.</p></div></div>
+// reveal, counters, bars
+const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const t = e.target; t.classList.add("in");
+  t.querySelectorAll("u[data-w]").forEach(u => u.style.width = u.dataset.w + "%");
+  const c = t.querySelector("[data-to]"); if (c) { const to = +c.dataset.to, st = performance.now(); (function f(n){ const p = Math.min(1,(n-st)/1200); c.textContent = Math.round(to*(1-Math.pow(1-p,3))) + (c.dataset.s||""); if (p<1) requestAnimationFrame(f); })(st); }
+  io.unobserve(t); }), {threshold:.15});
+document.querySelectorAll(".rv").forEach((el,i) => { el.style.transitionDelay = (i%4)*80 + "ms"; io.observe(el); });
 
-  <h2 class="t">Kaise hissa lein?</h2><p class="s">Chaar asaan qadam</p>
-  <div class="grid">${["Masla chunein jo Malir se talluq rakhta ho","Research karein aur hal tayar karein","Video ya report Drive/YouTube par upload karein","Yahan form bhar kar link jama karwayein"].map((t,i)=>`<div class="card step"><b>${i+1}</b><span>${t}</span></div>`).join("")}</div>
+// cursor glow + card tilt
+addEventListener("pointermove", e => { const g = $("#glow"); g.style.left = e.clientX + "px"; g.style.top = e.clientY + "px"; });
+document.querySelectorAll(".cat").forEach(c => { c.onpointermove = e => { const r = c.getBoundingClientRect(), x = (e.clientX-r.left)/r.width-.5, y = (e.clientY-r.top)/r.height-.5; c.style.transform = `perspective(700px) rotateX(${-y*8}deg) rotateY(${x*8}deg) translateY(-4px)`; }; c.onpointerleave = () => c.style.transform = ""; });
 
-  <h2 class="t">Inamaat</h2><p class="s">Top 3 ko inam, Top 10 ko khusoosi pehchan</p>
-  <div class="pod"><div class="p2"><span>${PRIZES[1][0]}</span><b>${esc(PRIZES[1][1])}</b><p class="mu">${esc(PRIZES[1][2])}</p></div>
-  <div class="p1"><span>${PRIZES[0][0]}</span><b>${esc(PRIZES[0][1])}</b><p class="mu">${esc(PRIZES[0][2])}</p></div>
-  <div class="p3"><span>${PRIZES[2][0]}</span><b>${esc(PRIZES[2][1])}</b><p class="mu">${esc(PRIZES[2][2])}</p></div></div>
-
-  <h2 class="t">Number kaise milenge?</h2><p class="s">Neutral judges in maiyaar par scoring karte hain</p>
-  <div class="card">${RUBRIC.map(([n,w])=>`<div class="bar"><em>${n}</em><i><u style="width:${w*3}%"></u></i><b>${w}%</b></div>`).join("")}</div>
-
-  <h2 class="t">Rules</h2>
-  <div class="card"><ul>
-   <li>Umar 18 saal ya zyada, aur masla District Malir se mutaliq ho.</li>
-   <li>Entry facts aur saboot par mabni ho. Bina saboot ilzaam ya zaati hamle qabil-e-qabool nahi.</li>
-   <li>On-ground filming mein apni safety ka khayal rakhein; sarkari ya security jagahon par ijazat ke baghair filming na karein.</li>
-   <li>Entry apni asal mehnat ho. Copy ki soorat mein entry khaarij hogi.</li>
-   <li>Shaye hone se pehle har entry ka review hota hai.</li></ul></div></main>`;
-}
-
-function join(){
-  const closed = new Date() > new Date(DEADLINE + "T23:59:59");
-  if (!ready) { $("#app").innerHTML = needApi(); return; }
-  $("#app").innerHTML = `<main style="max-width:700px"><h2 class="t" style="margin-top:8px">Registration &amp; Submission</h2><p class="s">Ek hi form mein apni details aur entry jama karwayein</p>
-  ${closed ? `<div class="msg er">Submission ki aakhri tareekh guzar chuki hai.</div>` : `<form id="f" class="card" autocomplete="off">
-  <div class="row"><div><label>Poora naam</label><input name="name" required maxlength="80"></div><div><label>Umar</label><input name="age" type="number" min="18" max="45" required></div></div>
-  <div class="row"><div><label>University / Profession</label><input name="org" required maxlength="100"></div><div><label>Area / Town (Malir)</label><input name="area" required maxlength="80"></div></div>
-  <div class="row"><div><label>WhatsApp number</label><input name="phone" required maxlength="20"></div><div><label>Category</label><select name="cat">${Object.entries(CATS).map(([k,v])=>`<option value="${k}">${v}</option>`).join("")}</select></div></div>
-  <label>Entry ka title</label><input name="title" required maxlength="150">
-  <label>Masla: kya problem hai aur kahan?</label><textarea name="issue" required maxlength="3000"></textarea>
-  <label>Hal: aap ki tajweez</label><textarea name="solution" required maxlength="3000"></textarea>
-  <label>Link (Drive / YouTube / Report) aur sources</label><input name="link" type="url" placeholder="https://..." required maxlength="400">
-  <label style="display:flex;gap:10px;font-weight:400;align-items:flex-start"><input type="checkbox" name="consent" required style="margin-top:5px"> Meri umar 18+ hai aur Malir Matters ko meri entry mere naam ke saath publish karne ki ijazat hai.</label>
-  <button class="btn g" id="sb" type="submit" style="margin-top:16px">Jama karwayein</button><div id="out"></div></form>`}</main>`;
-  const f = $("#f"); if (!f) return;
-  f.onsubmit = async e => {
-    e.preventDefault(); const d = Object.fromEntries(new FormData(f)); d.action = "submit"; d.consent = true; const b = $("#sb"); b.disabled = true; b.textContent = "Bhej raha hun...";
-    try { const r = await post(d);
-      if (r.ok) { f.reset(); $("#out").innerHTML = `<div class="msg">Shukriya! Aap ki entry mausool ho gayi. Review ke baad page par nazar aayegi.</div>`; }
-      else $("#out").innerHTML = `<div class="msg er">${r.error==="closed"?"Muqabla band ho chuka hai.":"Form check karein (umar 18+ aur link https:// se shuru ho)."}</div>`;
-    } catch { $("#out").innerHTML = `<div class="msg er">Net ya server ka masla, dobara koshish karein.</div>`; }
-    b.disabled = false; b.textContent = "Jama karwayein";
-  };
-}
-
-const ecard = d => `<div class="card"><span class="tag">${esc(CATS[d.cat]||d.cat)}</span><span class="tag">${esc(d.ageGroup)}</span>
-<h3>${esc(d.title)}</h3><p class="mu">${esc(d.name)} · ${esc(d.area)}</p>
-<p><b>Masla:</b> ${esc(d.issue)}</p><p><b>Hal:</b> ${esc(d.solution)}</p><a href="${esc(safeUrl(d.link))}" target="_blank" rel="noopener noreferrer">Entry dekhein →</a></div>`;
-
-async function gallery(){
-  const A = $("#app"); if (!ready) { A.innerHTML = needApi(); return; }
-  A.innerHTML = `<main><h2 class="t" style="margin-top:8px">Naujawano ki Entries</h2><p class="s">Review ke baad shaye hone wali entries</p><div id="g"><div class="sk"></div><div class="sk"></div></div></main>`;
-  try { const r = await (await fetch(API)).json();
-    $("#g").innerHTML = r.entries.length ? `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">${r.entries.map(ecard).join("")}</div>` : `<div class="card">Abhi koi entry shaye nahi hui.</div>`;
-  } catch { $("#g").innerHTML = `<div class="msg er">Entries load nahi ho sakeen.</div>`; }
-}
-
-function judge(){
-  const A = $("#app"); if (!ready) { A.innerHTML = needApi(); return; }
-  if (!cred) { A.innerHTML = `<main style="max-width:420px"><div class="card"><h3>Judge / Admin login</h3><label>Naam</label><input id="u" autocapitalize="none"><label>Password</label><input id="p" type="password">
-    <button class="btn g" id="go" style="margin-top:16px">Login</button><div id="out"></div></div></main>`;
-    $("#go").onclick = () => { cred = {user:$("#u").value.trim(), pass:$("#p").value}; panel(true); }; return; }
-  panel();
-}
-
-async function panel(first){
-  const A = $("#app"); A.innerHTML = `<main><div class="sk"></div><div class="sk"></div></main>`;
-  let r; try { r = await post({action:"list", ...cred}); } catch { r = {error:"net"}; }
-  if (r.error) { cred = null; judge(); $("#out").innerHTML = `<div class="msg er">${r.error==="auth"?"Naam ya password ghalat hai.":"Server se rabta nahi hua."}</div>`; return; }
-  let h = `<main><div class="card" style="display:flex;justify-content:space-between;align-items:center">Login: <b>${esc(cred.user)}</b><button class="btn sm o" id="lo">Logout</button></div>`;
-  if (r.admin) h += `<h2 class="t">Leaderboard</h2><div class="card scroll"><table><tr><th>#</th><th>Title</th><th>Naam</th><th>Judges</th><th>Average /100</th></tr>${r.board.map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.title)}</td><td>${esc(x.name)}</td><td>${x.n}</td><td><b>${(+x.avg).toFixed(1)}</b></td></tr>`).join("")}</table><button class="btn sm o" id="csv" style="margin-top:12px">Contacts CSV</button></div>`;
-  h += `<h2 class="t">Entries judge karein</h2><div id="el">${r.entries.map(e => { const m = r.mine[e.id];
-    return `<div class="card" style="margin-bottom:14px">${r.admin?`<span class="tag">${e.approved?"Shaye shuda":"Pending"}</span> <button class="btn sm o" data-ap="${esc(e.id)}" data-v="${!e.approved}">${e.approved?"Hide karein":"Approve karein"}</button>`:""}
-    ${ecard(e)}<hr style="border:0;border-top:1px solid var(--bd);margin:14px 0">
-    ${RUBRIC.map(([n,w],i)=>`<label>${n} (${w}%): <b id="v${esc(e.id)}${i}">${m?m.c[i]:5}</b>/10</label><input type="range" min="0" max="10" value="${m?m.c[i]:5}" data-e="${esc(e.id)}" data-i="${i}">`).join("")}
-    <button class="btn sm g" data-sv="${esc(e.id)}" style="margin-top:14px">Score save karein</button> <span class="mu" id="m${esc(e.id)}">${m?"Pehla total: "+(+m.total).toFixed(1):""}</span></div>`; }).join("")||`<div class="card">Abhi koi entry nahi aayi.</div>`}</div></main>`;
-  A.innerHTML = h;
-  $("#lo").onclick = () => { cred = null; judge(); };
-  A.oninput = e => { const t = e.target; if (t.dataset.e) $(`#v${t.dataset.e}${t.dataset.i}`).textContent = t.value; };
-  A.onclick = async e => { const t = e.target;
-    if (t.dataset.ap) { t.disabled = true; await post({action:"approve", entry:t.dataset.ap, value:t.dataset.v==="true", ...cred}); panel(); }
-    if (t.dataset.sv) { const id = t.dataset.sv, c = [...A.querySelectorAll(`input[data-e="${id}"]`)].map(x => +x.value);
-      const s = await post({action:"score", entry:id, c, ...cred}); $("#m"+id).textContent = s.ok ? "Save ho gaya: "+(+s.total).toFixed(1)+"/100" : "Save nahi hua"; }
-    if (t.id === "csv") { const q = v => '"'+String(v??"").replace(/"/g,'""')+'"';
-      const csv = "name,age,org,phone,title\n" + r.contacts.map(x => [x.name,x.age,x.org,x.phone,x.title].map(q).join(",")).join("\n");
-      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv],{type:"text/csv"})); a.download = "contacts.csv"; a.click(); }
-  };
-}
-render();
+// form + popup
+const ov = $("#ov"), link = new URL(SUBMIT_PAGE, location.href).href;
+$("#lt").textContent = link; $("#go").href = link;
+const close = () => ov.classList.remove("on");
+$("#dn").onclick = close; ov.onclick = e => { if (e.target === ov) close(); }; addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+$("#cp").onclick = async () => { try { await navigator.clipboard.writeText(link); $("#cp").textContent = "Copied ✓"; } catch { $("#cp").textContent = "Select karein"; } };
+function confetti(){ const cs = ["#34c985","#f5c04a","#fff","#0f9d63"]; for (let i=0;i<46;i++){ const s = document.createElement("span"); s.className = "cf"; s.style.cssText = `left:${Math.random()*100}vw;background:${cs[i%4]};animation-duration:${1.8+Math.random()*1.6}s;animation-delay:${Math.random()*.5}s;border-radius:${i%3?"2px":"50%"}`; document.body.appendChild(s); setTimeout(() => s.remove(), 4200); } }
+$("#f").onsubmit = async e => {
+  e.preventDefault(); const f = e.target, d = Object.fromEntries(new FormData(f)), b = $("#sb"), er = $("#er"); er.textContent = "";
+  if (new Date() > end) { er.textContent = "Registration ki aakhri tareekh guzar chuki hai."; return; }
+  if (+d.age < 18) { er.textContent = "Sirf 18+ naujawan hissa le sakte hain."; return; }
+  d.action = "register"; d.consent = true; b.disabled = true; b.textContent = "Bhej raha hun...";
+  try { const r = await (await fetch(API, {method:"POST", body:JSON.stringify(d)})).json();
+    if (r.ok) { f.reset(); ov.classList.add("on"); confetti(); $("#go").focus(); } else er.textContent = "Form check karein aur dobara koshish karein."; }
+  catch { er.textContent = "Net ya server ka masla, dobara koshish karein."; }
+  b.disabled = false; b.textContent = "Register karein";
+};
 </script>
 </body>
 </html>
