@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Malir Matters – Youth Competition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f3;--card:#fff;--tx:#14231b;--mu:#5d6d64;--pr:#0b6b44;--pr2:#e2f2ea;--ac:#f0b429;--bd:#e0e6e1;--er:#b3261e;--sh:0 6px 24px rgba(11,60,38,.08)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1511;--card:#17211b;--tx:#e9f1eb;--mu:#9baba2;--pr:#34b57a;--pr2:#1b3226;--bd:#273429;--er:#f2b8b5;--sh:none}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.65 Poppins,system-ui,sans-serif;padding-bottom:env(safe-area-inset-bottom,0px)}
+.top{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--bd);padding:env(safe-area-inset-top,0px) 16px 0}
+.top div{max-width:1000px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem;color:var(--pr)}.logo i{font-style:normal;color:var(--ac)}
+nav{display:flex;gap:4px;flex-wrap:wrap}nav button{border:0;background:none;color:var(--mu);padding:7px 14px;border-radius:99px;font:500 .88rem Poppins,sans-serif;cursor:pointer}
+nav button.on{background:var(--pr);color:#fff}
+.hero{background:linear-gradient(135deg,#06402a,#0b6b44 60%,#1b8a5a);color:#fff;text-align:center;padding:64px 20px 72px}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;margin:0 0 12px;font-weight:800}.hero h1 span{color:var(--ac)}
+.hero p{max-width:600px;margin:0 auto 24px;opacity:.92}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:22px}.chips b{background:rgba(255,255,255,.14);padding:6px 14px;border-radius:99px;font-weight:500;font-size:.85rem}
+main{max-width:1000px;margin:auto;padding:24px 16px 48px}
+.btn{display:inline-block;background:var(--ac);color:#2a1f00;border:0;padding:12px 26px;border-radius:99px;font:700 .95rem Poppins,sans-serif;cursor:pointer}
+.btn.g{background:var(--pr);color:#fff}.btn.sm{padding:6px 14px;font-size:.8rem}.btn.o{background:var(--pr2);color:var(--pr)}
+h2.t{font-size:1.5rem;margin:36px 0 4px;font-weight:700}p.s{color:var(--mu);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:20px;box-shadow:var(--sh)}
+.card h3{margin:6px 0;font-size:1.05rem}.ic{font-size:1.8rem}
+.step{display:flex;gap:12px}.step b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--pr);color:#fff;display:grid;place-items:center}
+.pod{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:end;text-align:center}
+.pod div{background:var(--card);border:1px solid var(--bd);border-radius:18px 18px 0 0;padding:16px 8px;box-shadow:var(--sh)}
+.pod .p1{padding-top:36px;background:linear-gradient(var(--pr2),var(--card))}.pod .p3{padding-top:12px}.pod span{font-size:2rem;display:block}
+.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:.88rem}.bar i{flex:1;height:10px;background:var(--pr2);border-radius:9px;overflow:hidden}.bar u{display:block;height:100%;background:var(--pr)}.bar em{width:150px;font-style:normal}.bar b{width:38px;text-align:right}
+.tag{display:inline-block;background:var(--pr2);color:var(--pr);padding:2px 12px;border-radius:99px;font-size:.75rem;font-weight:600;margin-right:4px}
+.mu{color:var(--mu);font-size:.88rem}
+label{display:block;margin:14px 0 5px;font-size:.82rem;font-weight:600;color:var(--mu)}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--bd);border-radius:12px;background:var(--bg);color:var(--tx);font:inherit}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--pr)}textarea{min-height:100px;resize:vertical}input[type=checkbox],input[type=range]{width:auto;padding:0}input[type=range]{width:100%}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.row{grid-template-columns:1fr}.pod{gap:6px}.bar em{width:110px}}
+.msg{padding:12px 14px;border-radius:12px;margin-top:14px;background:var(--pr2);color:var(--pr);font-weight:500}.msg.er{color:var(--er)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{padding:9px;border-bottom:1px solid var(--bd);text-align:left;white-space:nowrap;font-size:.88rem}
+.sk{height:140px;border-radius:18px;background:var(--pr2);margin-bottom:14px;opacity:.6}
+footer{text-align:center;color:var(--mu);font-size:.8rem;padding:24px}
+</style>
+</head>
+<body>
+<div class="top"><div><span class="logo">Malir <i>Matters</i></span><nav id="nav"></nav></div></div>
+<div id="app"></div>
+<footer>© Malir Matters · District Malir ka naujawan media platform</footer>
+
+<script>
+/* ====== SETTINGS ====== */
+const API = "PASTE_APPS_SCRIPT_WEB_APP_URL_HERE";
+const DEADLINE = "2027-01-31";
+const PRIZES = [["🥇","1st Position","Inam yahan likhein"],["🥈","2nd Position","Inam yahan likhein"],["🥉","3rd Position","Inam yahan likhein"]];
+const RUBRIC = [["Research quality",30],["Hal ki practicality",25],["Creativity",20],["Presentation",15],["Originality",10]];
+/* ======================= */
+const CATS = {research:"Research Report", video:"Video (AI / Manual)", doc:"On-Ground Documentary"};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u) ? u : "#";
+const ready = !API.startsWith("PASTE");
+const post = async o => (await fetch(API, {method:"POST", body:JSON.stringify(o)})).json();
+let cred = null;
+const tabs = [["home","Home"],["join","Hissa Lein"],["gallery","Entries"],["judge","Judges"]];
+
+addEventListener("hashchange", render); $("#nav").onclick = e => { if (e.target.dataset.k) location.hash = e.target.dataset.k; };
+function render(){
+  const p = location.hash.slice(1) || "home";
+  $("#nav").innerHTML = tabs.map(([k,l]) => `<button data-k="${k}" class="${p===k?"on":""}">${l}</button>`).join("");
+  ({home, join, gallery, judge}[p] || home)(); scrollTo(0,0);
+}
+const needApi = () => `<main><div class="msg er">Backend set nahi hua. index.html mein API link paste karein.</div></main>`;
+
+function home(){
+  $("#app").innerHTML = `
+  <section class="hero"><h1>Apne Malir ke masail,<br><span>apni awaaz</span></h1>
+  <p>District Malir ke naujawan: research karein, hal pesh karein, video ya documentary banayein, aur inaam jeetein.</p>
+  <a class="btn" href="#join">Abhi hissa lein →</a>
+  <div class="chips"><b>18+ naujawan</b><b>Top 3 ko inamaat</b><b>Top 10 ki pehchan</b><b>Aakhri tareekh: ${esc(DEADLINE)}</b></div></section>
+  <main>
+  <h2 class="t">Kya karna hai?</h2><p class="s">Teen tareeqon mein se koi ek chunein</p>
+  <div class="grid">
+   <div class="card"><div class="ic">📝</div><h3>Research Report</h3><p class="mu">Malir ke kisi masle par documented research aur uska hal.</p></div>
+   <div class="card"><div class="ic">🎬</div><h3>Video (AI / Manual)</h3><p class="mu">Masle par video banayein. AI aur manual dono ki ijazat hai.</p></div>
+   <div class="card"><div class="ic">📍</div><h3>On-Ground Documentary</h3><p class="mu">Maqam par ja kar haqeeqat ki documentary.</p></div></div>
+
+  <h2 class="t">Kaise hissa lein?</h2><p class="s">Chaar asaan qadam</p>
+  <div class="grid">${["Masla chunein jo Malir se talluq rakhta ho","Research karein aur hal tayar karein","Video ya report Drive/YouTube par upload karein","Yahan form bhar kar link jama karwayein"].map((t,i)=>`<div class="card step"><b>${i+1}</b><span>${t}</span></div>`).join("")}</div>
+
+  <h2 class="t">Inamaat</h2><p class="s">Top 3 ko inam, Top 10 ko khusoosi pehchan</p>
+  <div class="pod"><div class="p2"><span>${PRIZES[1][0]}</span><b>${esc(PRIZES[1][1])}</b><p class="mu">${esc(PRIZES[1][2])}</p></div>
+  <div class="p1"><span>${PRIZES[0][0]}</span><b>${esc(PRIZES[0][1])}</b><p class="mu">${esc(PRIZES[0][2])}</p></div>
+  <div class="p3"><span>${PRIZES[2][0]}</span><b>${esc(PRIZES[2][1])}</b><p class="mu">${esc(PRIZES[2][2])}</p></div></div>
+
+  <h2 class="t">Number kaise milenge?</h2><p class="s">Neutral judges in maiyaar par scoring karte hain</p>
+  <div class="card">${RUBRIC.map(([n,w])=>`<div class="bar"><em>${n}</em><i><u style="width:${w*3}%"></u></i><b>${w}%</b></div>`).join("")}</div>
+
+  <h2 class="t">Rules</h2>
+  <div class="card"><ul>
+   <li>Umar 18 saal ya zyada, aur masla District Malir se mutaliq ho.</li>
+   <li>Entry facts aur saboot par mabni ho. Bina saboot ilzaam ya zaati hamle qabil-e-qabool nahi.</li>
+   <li>On-ground filming mein apni safety ka khayal rakhein; sarkari ya security jagahon par ijazat ke baghair filming na karein.</li>
+   <li>Entry apni asal mehnat ho. Copy ki soorat mein entry khaarij hogi.</li>
+   <li>Shaye hone se pehle har entry ka review hota hai.</li></ul></div></main>`;
+}
+
+function join(){
+  const closed = new Date() > new Date(DEADLINE + "T23:59:59");
+  if (!ready) { $("#app").innerHTML = needApi(); return; }
+  $("#app").innerHTML = `<main style="max-width:700px"><h2 class="t" style="margin-top:8px">Registration &amp; Submission</h2><p class="s">Ek hi form mein apni details aur entry jama karwayein</p>
+  ${closed ? `<div class="msg er">Submission ki aakhri tareekh guzar chuki hai.</div>` : `<form id="f" class="card" autocomplete="off">
+  <div class="row"><div><label>Poora naam</label><input name="name" required maxlength="80"></div><div><label>Umar</label><input name="age" type="number" min="18" max="45" required></div></div>
+  <div class="row"><div><label>University / Profession</label><input name="org" required maxlength="100"></div><div><label>Area / Town (Malir)</label><input name="area" required maxlength="80"></div></div>
+  <div class="row"><div><label>WhatsApp number</label><input name="phone" required maxlength="20"></div><div><label>Category</label><select name="cat">${Object.entries(CATS).map(([k,v])=>`<option value="${k}">${v}</option>`).join("")}</select></div></div>
+  <label>Entry ka title</label><input name="title" required maxlength="150">
+  <label>Masla: kya problem hai aur kahan?</label><textarea name="issue" required maxlength="3000"></textarea>
+  <label>Hal: aap ki tajweez</label><textarea name="solution" required maxlength="3000"></textarea>
+  <label>Link (Drive / YouTube / Report) aur sources</label><input name="link" type="url" placeholder="https://..." required maxlength="400">
+  <label style="display:flex;gap:10px;font-weight:400;align-items:flex-start"><input type="checkbox" name="consent" required style="margin-top:5px"> Meri umar 18+ hai aur Malir Matters ko meri entry mere naam ke saath publish karne ki ijazat hai.</label>
+  <button class="btn g" id="sb" type="submit" style="margin-top:16px">Jama karwayein</button><div id="out"></div></form>`}</main>`;
+  const f = $("#f"); if (!f) return;
+  f.onsubmit = async e => {
+    e.preventDefault(); const d = Object.fromEntries(new FormData(f)); d.action = "submit"; d.consent = true; const b = $("#sb"); b.disabled = true; b.textContent = "Bhej raha hun...";
+    try { const r = await post(d);
+      if (r.ok) { f.reset(); $("#out").innerHTML = `<div class="msg">Shukriya! Aap ki entry mausool ho gayi. Review ke baad page par nazar aayegi.</div>`; }
+      else $("#out").innerHTML = `<div class="msg er">${r.error==="closed"?"Muqabla band ho chuka hai.":"Form check karein (umar 18+ aur link https:// se shuru ho)."}</div>`;
+    } catch { $("#out").innerHTML = `<div class="msg er">Net ya server ka masla, dobara koshish karein.</div>`; }
+    b.disabled = false; b.textContent = "Jama karwayein";
+  };
+}
+
+const ecard = d => `<div class="card"><span class="tag">${esc(CATS[d.cat]||d.cat)}</span><span class="tag">${esc(d.ageGroup)}</span>
+<h3>${esc(d.title)}</h3><p class="mu">${esc(d.name)} · ${esc(d.area)}</p>
+<p><b>Masla:</b> ${esc(d.issue)}</p><p><b>Hal:</b> ${esc(d.solution)}</p><a href="${esc(safeUrl(d.link))}" target="_blank" rel="noopener noreferrer">Entry dekhein →</a></div>`;
+
+async function gallery(){
+  const A = $("#app"); if (!ready) { A.innerHTML = needApi(); return; }
+  A.innerHTML = `<main><h2 class="t" style="margin-top:8px">Naujawano ki Entries</h2><p class="s">Review ke baad shaye hone wali entries</p><div id="g"><div class="sk"></div><div class="sk"></div></div></main>`;
+  try { const r = await (await fetch(API)).json();
+    $("#g").innerHTML = r.entries.length ? `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">${r.entries.map(ecard).join("")}</div>` : `<div class="card">Abhi koi entry shaye nahi hui.</div>`;
+  } catch { $("#g").innerHTML = `<div class="msg er">Entries load nahi ho sakeen.</div>`; }
+}
+
+function judge(){
+  const A = $("#app"); if (!ready) { A.innerHTML = needApi(); return; }
+  if (!cred) { A.innerHTML = `<main style="max-width:420px"><div class="card"><h3>Judge / Admin login</h3><label>Naam</label><input id="u" autocapitalize="none"><label>Password</label><input id="p" type="password">
+    <button class="btn g" id="go" style="margin-top:16px">Login</button><div id="out"></div></div></main>`;
+    $("#go").onclick = () => { cred = {user:$("#u").value.trim(), pass:$("#p").value}; panel(true); }; return; }
+  panel();
+}
+
+async function panel(first){
+  const A = $("#app"); A.innerHTML = `<main><div class="sk"></div><div class="sk"></div></main>`;
+  let r; try { r = await post({action:"list", ...cred}); } catch { r = {error:"net"}; }
+  if (r.error) { cred = null; judge(); $("#out").innerHTML = `<div class="msg er">${r.error==="auth"?"Naam ya password ghalat hai.":"Server se rabta nahi hua."}</div>`; return; }
+  let h = `<main><div class="card" style="display:flex;justify-content:space-between;align-items:center">Login: <b>${esc(cred.user)}</b><button class="btn sm o" id="lo">Logout</button></div>`;
+  if (r.admin) h += `<h2 class="t">Leaderboard</h2><div class="card scroll"><table><tr><th>#</th><th>Title</th><th>Naam</th><th>Judges</th><th>Average /100</th></tr>${r.board.map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.title)}</td><td>${esc(x.name)}</td><td>${x.n}</td><td><b>${(+x.avg).toFixed(1)}</b></td></tr>`).join("")}</table><button class="btn sm o" id="csv" style="margin-top:12px">Contacts CSV</button></div>`;
+  h += `<h2 class="t">Entries judge karein</h2><div id="el">${r.entries.map(e => { const m = r.mine[e.id];
+    return `<div class="card" style="margin-bottom:14px">${r.admin?`<span class="tag">${e.approved?"Shaye shuda":"Pending"}</span> <button class="btn sm o" data-ap="${esc(e.id)}" data-v="${!e.approved}">${e.approved?"Hide karein":"Approve karein"}</button>`:""}
+    ${ecard(e)}<hr style="border:0;border-top:1px solid var(--bd);margin:14px 0">
+    ${RUBRIC.map(([n,w],i)=>`<label>${n} (${w}%): <b id="v${esc(e.id)}${i}">${m?m.c[i]:5}</b>/10</label><input type="range" min="0" max="10" value="${m?m.c[i]:5}" data-e="${esc(e.id)}" data-i="${i}">`).join("")}
+    <button class="btn sm g" data-sv="${esc(e.id)}" style="margin-top:14px">Score save karein</button> <span class="mu" id="m${esc(e.id)}">${m?"Pehla total: "+(+m.total).toFixed(1):""}</span></div>`; }).join("")||`<div class="card">Abhi koi entry nahi aayi.</div>`}</div></main>`;
+  A.innerHTML = h;
+  $("#lo").onclick = () => { cred = null; judge(); };
+  A.oninput = e => { const t = e.target; if (t.dataset.e) $(`#v${t.dataset.e}${t.dataset.i}`).textContent = t.value; };
+  A.onclick = async e => { const t = e.target;
+    if (t.dataset.ap) { t.disabled = true; await post({action:"approve", entry:t.dataset.ap, value:t.dataset.v==="true", ...cred}); panel(); }
+    if (t.dataset.sv) { const id = t.dataset.sv, c = [...A.querySelectorAll(`input[data-e="${id}"]`)].map(x => +x.value);
+      const s = await post({action:"score", entry:id, c, ...cred}); $("#m"+id).textContent = s.ok ? "Save ho gaya: "+(+s.total).toFixed(1)+"/100" : "Save nahi hua"; }
+    if (t.id === "csv") { const q = v => '"'+String(v??"").replace(/"/g,'""')+'"';
+      const csv = "name,age,org,phone,title\n" + r.contacts.map(x => [x.name,x.age,x.org,x.phone,x.title].map(q).join(",")).join("\n");
+      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv],{type:"text/csv"})); a.download = "contacts.csv"; a.click(); }
+  };
+}
+render();
+</script>
+</body>
+</html>
