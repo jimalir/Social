@@ -150,9 +150,10 @@ footer{text-align:center;color:var(--mu);font-size:.82rem;padding:34px 18px 50px
 
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="glass md">
  <div class="ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
- <h3 id="mt">Registration Done!</h3><p>Shukriya! Ab apni entry jama karwane ke liye neeche wala link kholein.</p>
+ <h3 id="mt">Registration Done!</h3><p><b>Is link ko apne paas save kar lein.</b> Jab aap ka kaam (report, video ya documentary) mukammal ho jaye, to is link par ja kar apni entry submit karwa dein.</p>
  <div class="glass lnk"><span id="lt" style="flex:1"></span><button class="btn sm gh" id="cp" type="button">Copy</button></div>
  <a class="btn" id="go" style="width:100%">Entry Submit Karein →</a>
+ <a class="btn gh" id="wa" target="_blank" rel="noopener" style="width:100%;margin-top:10px;box-shadow:none">WhatsApp par link save karein</a>
  <button class="btn gh" id="dn" type="button" style="width:100%;margin-top:10px;box-shadow:none">Done</button></div></div>
 
 <script>
@@ -184,7 +185,7 @@ document.querySelectorAll(".cat").forEach(c => { c.onpointermove = e => { const 
 
 // form + popup
 const ov = $("#ov"), link = new URL(SUBMIT_PAGE, location.href).href;
-$("#lt").textContent = link; $("#go").href = link;
+$("#lt").textContent = link; $("#go").href = link; $("#wa").href = "https://wa.me/?text=" + encodeURIComponent("Malir Matters: apni entry submit karne ka link\n" + link);
 const close = () => ov.classList.remove("on");
 $("#dn").onclick = close; ov.onclick = e => { if (e.target === ov) close(); }; addEventListener("keydown", e => { if (e.key === "Escape") close(); });
 $("#cp").onclick = async () => { try { await navigator.clipboard.writeText(link); $("#cp").textContent = "Copied ✓"; } catch { $("#cp").textContent = "Select karein"; } };
